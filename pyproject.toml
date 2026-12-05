@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidencemaker"
+version = "0.1.0"
+description = "Evidence screenshot capture and PDF export tool"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "Pillow>=10.1",
+    # reportlab 4.0.8 - 4.4.1 depend on chardet (LGPL), forbidden by constitution I.
+    "reportlab>=4.4.2",
+    "pywin32>=306; sys_platform == 'win32'",
+    "pyobjc-core>=10.1; sys_platform == 'darwin'",
+    "pyobjc-framework-Cocoa>=10.1; sys_platform == 'darwin'",
+    "pyobjc-framework-Quartz>=10.1; sys_platform == 'darwin'",
+    "pyobjc-framework-ScreenCaptureKit>=10.1; sys_platform == 'darwin'",
+    "rumps>=0.4.0; sys_platform == 'darwin'",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.data-files]
+# About reads this file; ``pip install .`` puts a copy where core/licenses.py looks for it.
+"share/evidencemaker" = ["THIRD_PARTY_LICENSES.md"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

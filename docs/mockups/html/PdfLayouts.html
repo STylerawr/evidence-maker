@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><title>6. PDFレイアウト比較（1枚・2枚）</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#555}a:hover{color:#222}
+.pg{background:#fff;box-shadow:0 2px 8px rgba(0,0,0,0.18);box-sizing:border-box;display:flex;flex-direction:column}
+.hd{display:flex;justify-content:space-between;font-size:7px;color:#515154;border-bottom:1px solid #d2d2d7;padding-bottom:3px}
+.cap{font-size:8px;font-weight:700;margin-bottom:3px}
+.slot{display:flex;flex-direction:column}
+.img{background:#eef0f4;border:1px solid #c9ced8;box-sizing:border-box;display:flex;align-items:center;justify-content:center;font-size:8px;color:#515154}
+.ft{margin-top:auto;text-align:center;font-size:7px;color:#515154}
+.lb{font-size:16px;font-weight:700;margin:0}
+.ds{font-size:13px;color:#515154;margin:0;line-height:1.6}
+</style>
+</head><body style="margin:0;background:#fff">
+<div style="width: 760px; height: 640px; box-sizing: border-box; background: #e4e6eb; font-family: 'Noto Sans JP', sans-serif; color: #1d1d1f; padding: 40px; display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-size: 14px; color: #3a3a3c">2つとも同じ縮尺（実寸比）で並べています。</p>
+<div style="display: flex; gap: 60px; align-items: flex-end">
+<div style="display: flex; flex-direction: column; gap: 14px; width: 356px">
+<div class="pg" style="width: 356px; height: 252px; padding: 10px 18px 6px">
+<div class="hd"><span>2026-11-29_〇〇案件 / 130612</span><span>2026-11-29</span></div>
+<div class="slot" style="margin-top: 12px; align-items: center"><span class="cap" style="align-self: flex-start">Step 1　13:06:12</span><div class="img" style="width: 320px; height: 180px">1920×1080</div></div>
+<div class="ft">1 / 32</div>
+</div>
+<p class="lb">1枚（A4横）</p>
+<p class="ds">画像を最も大きく表示。<br>100ステップで100ページ。</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; width: 252px">
+<div class="pg" style="width: 252px; height: 356px; padding: 10px 12px 6px">
+<div class="hd"><span>2026-11-29_〇〇案件 / 130612</span></div>
+<div class="slot" style="margin-top: 10px"><span class="cap">Step 1　13:06:12</span><div class="img" style="width: 227px; height: 128px">1920×1080</div></div>
+<div class="slot" style="margin-top: 12px"><span class="cap">Step 2　13:06:45</span><div style="width: 227px; height: 128px; display: flex; align-items: center; justify-content: center"><div class="img" style="width: 71px; height: 47px">ダイアログ</div></div></div>
+<div class="ft">1 / 16</div>
+</div>
+<p class="lb">2枚（A4縦）<span style="font-size: 12px; font-weight: 500; color: #1d4ed8; margin-left: 8px">デフォルト</span></p>
+<p class="ds">100ステップで50ページ。<br>小さいダイアログは同じ縮尺で中央に。</p>
+</div>
+</div>
+</div>
+</body></html>
